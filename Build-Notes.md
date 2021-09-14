@@ -1,6 +1,5 @@
-# Build Notes
-
-## Electronics
+# Electronics
+## General
 1. Acquire/build a benchtop 12V power supply with
    * Anderson battery connector
    * high current capacity (for motor/mechanism testing)
@@ -13,6 +12,6 @@
    * provide easier mounting
    * manage cabling/connectors
 
-### Radio
+## Radio
 1. Make sure the radio is not buried inside the bot (wireless signal issues)
 1. Make sure the radio is able to be removed easily from the bot (needs to be programed at the kiosk during competition)
