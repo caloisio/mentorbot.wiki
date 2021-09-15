@@ -1,4 +1,3 @@
-[[__TOC__]]
 # Mechanical
 1. Add physical guards along the robot perimeter to protect the swerve module motors
 1. Construct alignment jig for swerve module 0-position calibration
